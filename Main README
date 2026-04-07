@@ -1,0 +1,23 @@
+# Zeerostock Assignment
+
+This project contains two parts:
+
+## Part A
+Inventory Search API + UI  
+👉 See /part-a/README.md
+
+## Part B
+Inventory Database + APIs  
+👉 See /part-b/README.md
+
+---
+
+## How to Run
+
+### Part A
+cd part-a  
+node server.js  
+
+### Part B
+cd part-b  
+node server.js  
